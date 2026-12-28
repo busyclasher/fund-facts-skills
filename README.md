@@ -5,15 +5,11 @@ Fund jargon? simple finance made clear and actionable. Using different agents an
 
 AI that finds funding your startup could qualify for and shows you why.
 
-Funding Fit turns a founder's profile into a shortlist of grants, accelerators, and investors. Every result explains what matches, what still needs checking, and where to verify the details. For a social enterprise, that means evaluating impact focus alongside practical requirements such as geography, stage, and deadlines.
+Enter your company's geography, stage, sector, funding target, and optional impact goals. Funding Fit searches public sources for angels, VCs, and other relevant backers, checks documented requirements, and ranks the opportunities with links to the evidence. See which backers accept pitches publicly, what signals they have published recently, and what you still need to verify.
 
-### First release
+- [Build prompt](BUILD_PROMPT.md) specifies live discovery, evidence checks, ranking, and refresh.
+- [Demo scenario](DEMO.md) gives a reproducible social enterprise example using fictional sources.
 
-A founder enters where the startup operates, its stage, the amount and type of funding it seeks, and its impact goals. Funding Fit returns a shortlist with source links, a fit explanation, any unresolved questions, and a suggested next step.
+### Start building with Codex
 
-The first demo uses a fictional Singapore social enterprise and synthetic funding opportunities. It shows how the same shortlist changes as the founder updates the profile.
-
-- [Build prompt](BUILD_PROMPT.md) defines the workflow and acceptance criteria.
-- [Demo scenario](DEMO.md) contains the sample data and expected outcomes.
-
-The repo currently contains the project brief and demo specification.
+Open this repo in Codex and ask it to read `BUILD_PROMPT.md` and `DEMO.md` before implementing the first release. The Markdown files are project instructions and examples. The repo currently contains the product specification rather than a running app.
