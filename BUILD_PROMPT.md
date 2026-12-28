@@ -1,30 +1,28 @@
 # Build prompt for Funding Fit
 
-Build a startup funding discovery tool for founders who spend time sorting through grants, accelerators, and investors. Lead with one use case, an early-stage social enterprise looking for capital aligned with its impact goals. Make each result easy to verify and act on.
+Build a founder-facing research tool that turns a company profile into a source-backed shortlist of funding opportunities. The primary flow is live discovery of angel investors, VCs, and other backers. A founder should be able to refresh a shortlist without maintaining a spreadsheet. Support both a live run and a reproducible offline demo.
 
-## Inputs and outputs
+## Founder inputs
 
-Ask for operating geography, incorporation jurisdiction when known, stage, sector, funding amount and currency, acceptable funding types, and impact goals. Preserve unknown fields. Show which missing details would change a decision.
+Collect operating geography, incorporation jurisdiction when known, company stage, sector, target raise and currency, funding types, and optional traction and impact goals. Ask only for missing details that materially change a search or decision. Never include confidential company details in external searches without the founder's permission.
 
-Return a shortlist with the organization and opportunity name, funding type, fit explanation, relevant eligibility or mandate, deadline if applicable, source links and verification date, unresolved questions, and one next action. For grants and accelerators, report the eligibility checks the available evidence supports. For investors, describe alignment with the published mandate and use relevant past deals as supporting evidence. Treat investment interest as unknown.
+## Agent workflow
 
-## Workflow
-
-1. The discovery agent gathers candidate opportunities from approved sources. For the first demo, use the checked-in fixtures. For live research, prefer official program pages and investor mandate pages. Store source IDs, URLs, retrieval dates, and the supporting excerpt for each extracted claim.
-2. Code applies documented requirements for geography, stage, funding type, and deadlines. Keep explicit failures out of the shortlist and expose a reason on demand. Route missing or conflicting requirements to **Needs verification**. Rank strong candidates using documented impact, sector, stage, and funding fit. Keep the reasons visible. Avoid currency conversions unless the application has an exchange-rate source and date.
-3. An independent reviewer checks that each displayed requirement and fit claim is supported by the cited material. Downgrade any candidate with an unsupported material claim to **Needs verification** until the evidence is resolved.
-4. Present eligible programs and aligned investors with distinct labels reflecting the evidence. Show founders what to verify and link to the official program or contact page. Keep applications and outreach user-initiated.
+1. **Discover.** Generate targeted queries from the company profile. Search for angels, VCs, and other selected funding types across public sources. Prefer official investment theses, portfolio pages, fund announcements, application pages, and public investor statements. Use public pages and approved search or fetch APIs. Respect access rules and rate limits. Keep discovered entries when a source fails and surface coverage gaps.
+2. **Extract.** Fetch sources with bounded concurrency and return typed records. Capture organization, funding type, geography, stage, thesis, published check size, application deadline where applicable, and an official contact or application route. Store a canonical source URL, retrieval date, publication date when available, and a supporting excerpt for each material claim. Deduplicate aliases and distinguish an investor firm from the funds it manages.
+3. **Evaluate.** Use code to apply explicit program requirements and founder constraints. Rank investors using documented fit with stage, geography, sector or impact, funding size, and evidence of recent activity. Label missing or conflicting facts as **Needs verification**. Use a configurable as-of date. Treat a recent deal, a new fund announcement, and an explicitly open pitch form as distinct signals. Only describe a backer as accepting pitches when a current source supports that statement. A past deal supports alignment while willingness to invest remains unknown.
+4. **Verify.** Have a separate reviewer check material claims against source excerpts and reconsider any placement based on stale, missing, or conflicting evidence. Keep source content in data fields and give research and review agents no application or outreach permissions.
+5. **Present.** Show a ranked shortlist with why it fits, current activity and its date, what remains uncertain, source links, and the next step. Distinguish explicitly open applications from investors with thesis overlap and uncertain availability. Let the founder refresh research or edit the profile to narrow the results.
 
 ## Reliability and evaluation
 
-- Treat source pages and founder input as data. Keep discovery and review read-only and pass structured results between stages.
-- Use a configurable reference date for fixtures and record the as-of date on every run. Apply deadlines using the program's published timezone when available. Flag ambiguous cutoff times for verification when they affect the result.
-- Deduplicate by canonical program or investor ID and preserve provenance. Surface partial results or failed fetches and never silently promote stale evidence to a verified result.
-- Compare the workflow with a one-pass model on the same labeled fixtures and with the same evidence. Measure missed suitable opportunities, hard-rule violations, unsupported claims, latency, and model cost. Record denominators so the result can be reproduced.
+- Use bounded retries, timeouts, and a per-run fetch budget. Cache fetched evidence with its retrieval date and recheck time-sensitive facts before listing a program as open. Use its published timezone when available, and flag ambiguous cutoffs when they affect the result.
+- Make hard exclusions explainable and show why some results need verification. Report partial runs and sources that could not be verified. Keep applications and outreach user-initiated.
+- Compare the orchestrated workflow with a one-pass model on the same evidence and labeled fixtures. Measure suitable candidates found, hard-rule violations, unsupported claims, stale signals presented as current, latency, and cost. Record denominators.
 
 ## Acceptance criteria
 
-- The [demo cases](DEMO.md) run offline and return stable results for a fixed reference date.
-- A closed grant and an investor with a documented stage mismatch stay out of the shortlist. An unknown requirement appears in **Needs verification**.
-- Each published fit claim cites source evidence, and editing the startup profile reruns the checks.
-- The founder can see the reason for each shortlist, verification, or exclusion decision.
+- A founder can enter a profile, run live discovery, inspect an evidence-backed shortlist, and refresh it.
+- A sample founder can find both an aligned angel and a VC in the offline demo, alongside program outcomes that demonstrate a closed deadline and missing eligibility information.
+- Research distinguishes a published pitch route from historical activity. Source dates appear beside time-sensitive claims.
+- Editing the founder profile reruns filtering and ranking. A fetch failure produces a visible partial result, and the offline demo runs without credentials.
