@@ -1,3 +1,6 @@
 __pycache__/
 .env
 .env.*
+
+/BUILD_PROMPT.md
+/DEMO.md

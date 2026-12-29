@@ -7,9 +7,6 @@ AI that finds funding your startup could qualify for and shows you why.
 
 Enter your company's geography, stage, sector, funding target, and optional impact goals. Funding Fit searches public sources for angels, VCs, and other relevant backers, checks documented requirements, and ranks the opportunities with links to the evidence. See which backers accept pitches publicly, what signals they have published recently, and what you still need to verify.
 
-- [Build prompt](BUILD_PROMPT.md) specifies live discovery, evidence checks, ranking, and refresh.
-- [Demo scenario](DEMO.md) gives a reproducible social enterprise example using fictional sources.
-
 ### Run the terminal prototype
 
 Use Python 3.10 or newer. There are no package dependencies.

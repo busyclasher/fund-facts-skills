@@ -191,7 +191,7 @@ def demo_candidates(raw):
             "name": row["name"],
             "type": row["type"],
             "evidence": {
-                field: {"value": value, "source": "DEMO.md#synthetic-opportunities", "excerpt": row["excerpt"],
+                field: {"value": value, "source": "fixtures/opportunities.json", "excerpt": row["excerpt"],
                         "retrieved_on": DEMO_DATE.isoformat(), "published_on": None}
                 for field, value in claims.items()
             },
