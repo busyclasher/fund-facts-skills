@@ -1,0 +1,160 @@
+[
+  {
+    "id": "global-food",
+    "owner": "Food Access Trust",
+    "funder_id": "global-food",
+    "markets": [
+      "GLOBAL"
+    ],
+    "language": "en",
+    "url": "https://food-access.example/grants",
+    "source_type": "foundation",
+    "refresh_hours": 24,
+    "parser": "html",
+    "fixture": "fixtures/sources/global-food.html"
+  },
+  {
+    "id": "id-pilot",
+    "owner": "Dana Pilot Nusantara",
+    "funder_id": "id-pilot",
+    "markets": [
+      "ID",
+      "SG"
+    ],
+    "language": "id",
+    "url": "https://nusantara.example/grant",
+    "source_type": "foundation",
+    "refresh_hours": 24,
+    "parser": "html",
+    "fixture": "fixtures/sources/id-pilot.html"
+  },
+  {
+    "id": "sea-vc",
+    "owner": "Mekong Circular Capital",
+    "funder_id": "sea-vc",
+    "markets": [
+      "ID",
+      "MY",
+      "VN",
+      "PH",
+      "TH",
+      "SG"
+    ],
+    "language": "en",
+    "url": "https://mekong.example/mandate",
+    "source_type": "investor",
+    "refresh_hours": 24,
+    "parser": "html",
+    "fixture": "fixtures/sources/sea-vc.html"
+  },
+  {
+    "id": "ph-lab",
+    "owner": "Community Food Lab",
+    "funder_id": "ph-lab",
+    "markets": [
+      "PH"
+    ],
+    "language": "en",
+    "url": "https://community-food.example/lab",
+    "source_type": "programme",
+    "refresh_hours": 24,
+    "parser": "html",
+    "fixture": "fixtures/sources/ph-lab.html"
+  },
+  {
+    "id": "startup-studio-id",
+    "owner": "Startup Studio Indonesia",
+    "funder_id": "startup-studio-id",
+    "markets": [
+      "ID"
+    ],
+    "language": "id",
+    "url": "https://startupstudio.id/",
+    "source_type": "programme",
+    "refresh_hours": 24,
+    "parser": "html"
+  },
+  {
+    "id": "cradle",
+    "owner": "Cradle",
+    "funder_id": "cradle",
+    "markets": [
+      "MY"
+    ],
+    "language": "en",
+    "url": "https://www.cradle.com.my/cip-spark",
+    "source_type": "government",
+    "refresh_hours": 24,
+    "parser": "html"
+  },
+  {
+    "id": "vietnam-nic",
+    "owner": "Vietnam National Innovation Center",
+    "funder_id": "vietnam-nic",
+    "markets": [
+      "VN"
+    ],
+    "language": "en",
+    "url": "https://vic.nic.gov.vn/2024-en",
+    "source_type": "government",
+    "refresh_hours": 24,
+    "parser": "html"
+  },
+  {
+    "id": "startup-ph",
+    "owner": "Startup Philippines",
+    "funder_id": "startup-ph",
+    "markets": [
+      "PH"
+    ],
+    "language": "en",
+    "url": "https://startup.gov.ph/startup-grant-fund-dict",
+    "source_type": "government",
+    "refresh_hours": 24,
+    "parser": "html"
+  },
+  {
+    "id": "thailand-nia",
+    "owner": "Thailand National Innovation Agency",
+    "funder_id": "thailand-nia",
+    "markets": [
+      "TH"
+    ],
+    "language": "th",
+    "url": "https://www.nia.or.th/service/financial-support",
+    "source_type": "government",
+    "refresh_hours": 24,
+    "parser": "html"
+  },
+  {
+    "id": "radical-fund",
+    "owner": "The Radical Fund",
+    "funder_id": "radical-fund",
+    "markets": [
+      "ID",
+      "MY",
+      "VN",
+      "PH",
+      "TH",
+      "SG"
+    ],
+    "language": "en",
+    "url": "https://www.theradicalfund.com/investment",
+    "source_type": "investor",
+    "refresh_hours": 24,
+    "parser": "html"
+  },
+  {
+    "id": "welthungerhilfe",
+    "owner": "Welthungerhilfe",
+    "funder_id": "welthungerhilfe",
+    "markets": [
+      "GLOBAL"
+    ],
+    "language": "en",
+    "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application",
+    "source_type": "foundation",
+    "refresh_hours": 24,
+    "parser": "html"
+  }
+]

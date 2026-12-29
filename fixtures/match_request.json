@@ -1,0 +1,14 @@
+{
+  "as_of": "2027-06-15T12:00:00+00:00",
+  "profile": {
+    "incorporation": "SG",
+    "operating_markets": ["SG"],
+    "planned_project_markets": ["ID"],
+    "confirmed_project_markets": [],
+    "stage": "pre-seed",
+    "sectors": ["food waste"],
+    "funding_types": ["grant", "vc", "incubator"],
+    "target_amount": 100000,
+    "currency": "SGD"
+  }
+}

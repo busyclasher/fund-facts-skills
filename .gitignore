@@ -4,3 +4,5 @@ __pycache__/
 
 /BUILD_PROMPT.md
 /DEMO.md
+
+/.funding-fit.sqlite3*
