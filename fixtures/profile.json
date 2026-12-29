@@ -1,0 +1,10 @@
+{
+  "geography": ["Singapore", "Southeast Asia"],
+  "incorporation": "Singapore",
+  "stage": "pre-seed",
+  "sectors": ["food waste", "circular economy", "social impact"],
+  "funding_types": ["angel", "vc", "grant", "accelerator"],
+  "target_amount": 100000,
+  "currency": "SGD",
+  "milestones": ["completed pilot"]
+}

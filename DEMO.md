@@ -19,7 +19,7 @@ All organizations and program terms below are fictional. The source IDs stand in
 
 ## Walkthrough
 
-1. Run the profile and compare the shortlist with the expected results above. Open the evidence for the grant and both aligned investors. Show which investor explicitly accepts pitches and which only has mandate evidence.
-2. Change the accepted funding type to grants only. Both equity investors should leave the shortlist with a funding-type reason.
-3. Add an unsupported claim about the grant deadline to a draft result. The reviewer should flag the claim and withhold the candidate from the verified shortlist until the evidence is resolved.
+1. Run `python3 funding_fit.py demo` and compare the shortlist with the expected results above. Open the evidence for the grant and both aligned investors. Show which investor explicitly accepts pitches and which only has mandate evidence.
+2. Run `python3 funding_fit.py demo --types grant` to accept grants only. Both equity investors should leave the shortlist with a funding-type reason.
+3. Run `python3 -m unittest test_funding_fit.FundingFitTests.test_unsupported_deadline_is_withheld` to simulate a draft with an unsupported grant deadline. The reviewer should flag the claim and withhold the candidate from the verified shortlist until the evidence is resolved.
 4. Compare the results against a one-pass baseline using the same fixture evidence. Report the number of suitable candidates found, disqualified candidates surfaced, and material claims unsupported by the source.

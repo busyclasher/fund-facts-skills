@@ -1,0 +1,71 @@
+[
+  {
+    "id": "G1",
+    "name": "Neighbourhood Impact Pilot Grant",
+    "type": "grant",
+    "claims": {
+      "incorporation": ["Singapore"],
+      "sectors": ["social impact"],
+      "milestones": ["completed pilot"],
+      "funding": {"currency": "SGD", "min": null, "max": 100000},
+      "deadline": "2027-06-30"
+    },
+    "excerpt": "Singapore-incorporated teams with a completed social-impact pilot can apply for up to SGD 100,000. Applications close on 30 June 2027."
+  },
+  {
+    "id": "G2",
+    "name": "Circular Systems Challenge",
+    "type": "grant",
+    "claims": {
+      "geography": ["Singapore"],
+      "sectors": ["food waste"],
+      "milestones": ["completed pilot"],
+      "funding": {"currency": "SGD", "min": null, "max": 100000},
+      "deadline": "2027-05-31"
+    },
+    "excerpt": "Singapore teams piloting food-waste solutions can apply for up to SGD 100,000. Applications closed on 31 May 2027."
+  },
+  {
+    "id": "I1",
+    "name": "Orchard Impact Partners",
+    "type": "vc",
+    "claims": {
+      "geography": ["Southeast Asia"],
+      "stages": ["pre-seed"],
+      "sectors": ["circular economy"],
+      "funding": {"currency": "SGD", "min": 75000, "max": 200000}
+    },
+    "excerpt": "We invest SGD 75,000–200,000 in pre-seed circular-economy ventures across Southeast Asia."
+  },
+  {
+    "id": "I3",
+    "name": "Fern Angel Network",
+    "type": "angel",
+    "claims": {
+      "geography": ["Southeast Asia"],
+      "stages": ["pre-seed"],
+      "sectors": ["food waste"],
+      "funding": {"currency": "SGD", "min": 25000, "max": 100000},
+      "signal": {"kind": "open_pitch", "date": "2027-06-15"}
+    },
+    "excerpt": "We back pre-seed Southeast Asian ventures tackling food waste with SGD 25,000–100,000. Our public pitch form is accepting submissions as of 15 June 2027."
+  },
+  {
+    "id": "I2",
+    "name": "Common Ground Growth Fund",
+    "type": "vc",
+    "claims": {
+      "geography": ["Southeast Asia"],
+      "stages": ["series b", "series c", "growth"],
+      "sectors": ["circular economy"]
+    },
+    "excerpt": "We fund Southeast Asian circular-economy companies at Series B, Series C, and growth stage."
+  },
+  {
+    "id": "A1",
+    "name": "Civic Works Accelerator",
+    "type": "accelerator",
+    "claims": {"sectors": ["social impact"]},
+    "excerpt": "This accelerator provides pilot funding for community ventures. See the separate eligibility handbook for geographic requirements."
+  }
+]
